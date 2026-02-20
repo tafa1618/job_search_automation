@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Analysis - Mockup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .match-glow {
+            filter: drop-shadow(0 0 15px rgba(234, 179, 8, 0.4));
+        }
+    </style>
+</head>
+
+<body class="bg-[#0f172a] text-slate-200 min-h-screen flex overflow-hidden">
+
+    <!-- Sidebar (Mini) -->
+    <aside class="w-20 glass border-r border-slate-800 flex flex-col h-screen items-center py-8 gap-8">
+        <div class="w-10 h-10 bg-yellow-500 rounded-lg flex items-center justify-center shadow-lg shadow-yellow-500/20">
+            <i data-lucide="zap" class="text-white w-6 h-6"></i>
+        </div>
+        <nav class="flex flex-col gap-6">
+            <div class="p-3 bg-yellow-500/10 text-yellow-500 rounded-xl cursor-pointer"><i
+                    data-lucide="layout-dashboard"></i></div>
+            <div class="p-3 text-slate-500 hover:text-white transition cursor-pointer"><i data-lucide="search"></i>
+            </div>
+            <div class="p-3 text-slate-500 hover:text-white transition cursor-pointer"><i data-lucide="file-text"></i>
+            </div>
+            <div class="p-3 text-slate-500 hover:text-white transition cursor-pointer"><i data-lucide="settings"></i>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="flex-1 flex overflow-hidden">
+        <!-- Job Content -->
+        <div class="flex-1 overflow-y-auto p-12 bg-slate-900/50">
+            <div class="mb-8">
+                <button class="text-slate-500 hover:text-white transition flex items-center gap-2 mb-6 text-sm">
+                    <i data-lucide="arrow-left" class="w-4 h-4"></i> Retour au Dashboard
+                </button>
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-2">Service Coordinator</h2>
+                        <div class="flex items-center gap-4 text-slate-400">
+                            <span class="flex items-center gap-1"><i data-lucide="building-2" class="w-4 h-4"></i>
+                                Toromont Cat</span>
+                            <span class="flex items-center gap-1"><i data-lucide="map-pin" class="w-4 h-4"></i> Québec,
+                                QC, Canada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="prose prose-invert max-w-none text-slate-300">
+                <h3 class="text-white">Description du Poste</h3>
+                <p>Relevant du Service Manager, vous serez responsable de la coordination fluide de l'atelier de
+                    maintenance pour les équipements lourds Caterpillar. Vous ferez le pont entre les techniciens, les
+                    clients et le service administratif.</p>
+                <h4 class="text-white">Responsabilités :</h4>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>Planifier les maintenances préventives et curatives.</li>
+                    <li>Ouvrir et suivre les bons de travail (Maintenance Orders).</li>
+                    <li>Gérer l'interface client pour les devis et la facturation.</li>
+                    <li>Garantir le respect des normes HSSE de Caterpillar.</li>
+                </ul>
+                <h4 class="text-white">Exigences :</h4>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li>Formation d'ingénieur en mécanique ou équivalent.</li>
+                    <li>Bilinguisme Anglais/Français obligatoire.</li>
+                    <li>Expérience avec les systèmes de gestion de maintenance (GMAO/SAP).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- AI Panel -->
+        <div class="w-[450px] glass border-l border-white/10 p-8 flex flex-col gap-8 overflow-y-auto bg-slate-800/40">
+            <div class="p-6 bg-yellow-500/10 border border-yellow-500/20 rounded-3xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-24 h-24 bg-yellow-500/10 rounded-full blur-3xl -mr-10 -mt-10">
+                </div>
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="font-bold text-white">Analyse de Matching IA</h3>
+                    <i data-lucide="sparkles" class="text-yellow-500 w-5 h-5"></i>
+                </div>
+                <div class="flex items-center gap-6">
+                    <div class="relative w-20 h-20 flex items-center justify-center">
+                        <svg class="w-full h-full transform -rotate-90">
+                            <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="8" fill="transparent"
+                                class="text-slate-700"></circle>
+                            <circle cx="40" cy="40" r="36" stroke="currentColor" stroke-width="8" fill="transparent"
+                                stroke-dasharray="226" stroke-dashoffset="14" class="text-yellow-500 match-glow">
+                            </circle>
+                        </svg>
+                        <span class="absolute text-xl font-bold text-white">94%</span>
+                    </div>
+                    <div>
+                        <p class="text-xs text-yellow-500 font-bold uppercase mb-1">Excellent Match</p>
+                        <p class="text-sm text-slate-300">Votre expérience chez <b>Neemba</b> est identique aux besoins
+                            de Toromont.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-4">Points Forts Identifiés</h4>
+                <div class="space-y-3">
+                    <div class="flex items-center gap-3 bg-white/5 p-3 rounded-2xl border border-white/5">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        <span class="text-sm">Expertise Matériel Caterpillar</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white/5 p-3 rounded-2xl border border-white/5">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        <span class="text-sm">Maîtrise Coordination CVA</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-white/5 p-3 rounded-2xl border border-white/5">
+                        <i data-lucide="check-circle-2" class="text-green-500 w-5 h-5"></i>
+                        <span class="text-sm">Bilinguisme Technique</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-auto flex flex-col gap-4">
+                <button
+                    class="w-full bg-yellow-500 hover:bg-yellow-400 text-[#0f172a] p-4 rounded-3xl font-bold transition flex items-center justify-center gap-3 shadow-xl shadow-yellow-500/20">
+                    <i data-lucide="pen-tool" class="w-5 h-5"></i> Générer Candidature Tailored
+                </button>
+                <button
+                    class="w-full bg-slate-700 hover:bg-slate-600 text-white p-4 rounded-3xl font-bold transition flex items-center justify-center gap-3">
+                    <i data-lucide="external-link" class="w-5 h-5"></i> Voir sur LinkedIn
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
